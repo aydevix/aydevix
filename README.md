@@ -6,6 +6,6 @@
   <br><br>
 
   <!-- Вторая картинка (статичная) -->
-  <img src="https://raw.githubusercontent.com/aydevix/aydevix/main/project-land.svg" width="1608" alt="my projects" />
+  <img src="https://raw.githubusercontent.com/aydevix/aydevix/main/proj.svg" width="1608" alt="my projects" />
 
 </div>
