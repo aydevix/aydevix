@@ -1,39 +1,11 @@
-<p align="center">
-  <img src="https://github.com/THEGOLDENPRO/anime-girls-and-computers/blob/main/linux/arch/tsubasa_katsuki_arch.jpg?raw=true" alt="Tsubasa Katsuki on Arch Linux" width="900" />
-</p>
+<div align="center">
 
-# Ayone
+  <!-- Первая картинка (анимированная) -->
+  <img src="https://raw.githubusercontent.com/aydevix/aydevix/main/main-land-animated.svg" width="1608" alt="who am i" />
 
-```
-$ whoami
-Artem · 13 y.o. · Belarus
-```
+  <br><br>
 
-## ── about ──────────────────────────────────────────
+  <!-- Вторая картинка (статичная) -->
+  <img src="https://raw.githubusercontent.com/aydevix/aydevix/main/project-land.svg" width="1608" alt="my projects" />
 
-- Programmer · content creator · vibecoder · designer
-- Writes in **Go** and **Lua**
-- Minimalism and Linux enthusiast
-- Building a portfolio out of personal projects
-
-## ── stack ──────────────────────────────────────────
-
-[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://go.dev)
-[![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)](https://www.lua.org)
-[![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash)
-
-## ── now ────────────────────────────────────────────
-
-nothing...
-
-## ── languages ──────────────────────────────────────
-
-- Russian — fluent
-- Belarusian — basic
-- English — basic
-
----
-
-```
-$ exit
-```
+</div>
